@@ -1,0 +1,5 @@
+# Data and outputs never go in the repo (data live on OSF and NeuroVault).
+data/
+results/
+*.asv
+.DS_Store
